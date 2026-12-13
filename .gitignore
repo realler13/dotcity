@@ -1,0 +1,12 @@
+/snapshots/
+/dotcity
+/dist/
+
+# Private working notes and agents' guides (kept local)
+DENIS.md
+DENIS-*.md
+*-agy.md
+*-codex.md
+*-claude.md
+BRIEF-*.md
+NOTES-*.md
