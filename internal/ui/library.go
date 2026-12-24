@@ -344,11 +344,11 @@ const (
 
 // BrowserEntry is one row in the Library folder browser.
 type BrowserEntry struct {
-	Kind        BrowserEntryKind
-	Name        string
-	Path        string
-	TrackCount  int  // For EntryPlayFolder or leaf folders
-	HasSubdirs  bool // For EntryDir: whether it contains nested folders
+	Kind       BrowserEntryKind
+	Name       string
+	Path       string
+	TrackCount int  // For EntryPlayFolder or leaf folders
+	HasSubdirs bool // For EntryDir: whether it contains nested folders
 }
 
 // ReadFolderEntries lists visible directories, playlists, and audio files in dir.

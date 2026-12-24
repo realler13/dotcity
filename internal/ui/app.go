@@ -42,23 +42,23 @@ type StationFetcher func(ctx context.Context) ([]StationItem, error)
 
 // RunOptions configures an interactive App session.
 type RunOptions struct {
-	Backend        Backend
-	FetchStations  StationFetcher
-	Tracks         []TrackItem  // Optional local files / parsed playlist queue (mixed files + URLs)
-	InitialURL     string       // Optional direct stream URL
-	InitialStation string       // Optional station ID/name to auto-select & play (e.g. --station)
-	InitialRecent  *RecentItem  // Optional folder/playlist/url to record into Recent on startup
-	ConfigPath     string       // Path to config.json (default ConfigPath())
-	ThemeOverride  city.ThemeID // Optional startup sky theme override (does not overwrite config)
+	Backend          Backend
+	FetchStations    StationFetcher
+	Tracks           []TrackItem  // Optional local files / parsed playlist queue (mixed files + URLs)
+	InitialURL       string       // Optional direct stream URL
+	InitialStation   string       // Optional station ID/name to auto-select & play (e.g. --station)
+	InitialRecent    *RecentItem  // Optional folder/playlist/url to record into Recent on startup
+	ConfigPath       string       // Path to config.json (default ConfigPath())
+	ThemeOverride    city.ThemeID // Optional startup sky theme override (does not overwrite config)
 	ClockOverride    float64      // Optional fixed clock hour override when HasClockOverride is true
 	HasClockOverride bool
-	InitialVolume    int  // Initial volume 0..100 when HasInitialVolume is true (default 70)
+	InitialVolume    int // Initial volume 0..100 when HasInitialVolume is true (default 70)
 	HasInitialVolume bool
 	Mute             bool // Start muted (volume 0, guarantees silent playback)
 	ColorMode        ColorMode
-	StartView      ViewMode
-	Mode           city.Mode // Defaults to city.ModeCalm
-	FPS            int       // Defaults to 20
+	StartView        ViewMode
+	Mode             city.Mode // Defaults to city.ModeCalm
+	FPS              int       // Defaults to 20
 }
 
 // App manages the interactive terminal loop, live resize, and user commands.
@@ -498,7 +498,7 @@ func (a *App) stepStation(delta int) {
 	}
 	next := 0
 	if cur >= 0 {
-		next = ((cur + delta) % len(filtered) + len(filtered)) % len(filtered)
+		next = ((cur+delta)%len(filtered) + len(filtered)) % len(filtered)
 	}
 	a.state.SelectedIdx = next
 	a.playStation(filtered[next])

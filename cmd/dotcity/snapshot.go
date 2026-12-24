@@ -76,9 +76,9 @@ func writeSnapshot(opts snapshotOpts) error {
 		Volume:      70,
 		Position:    time.Duration(opts.T * float64(time.Second)),
 		Levels:      levels,
-		Favourites: []string{"groovesalad", "dronezone"},
-		LibTab:     ui.TabFolders,
-		BrowserDir: "~/Music",
+		Favourites:  []string{"groovesalad", "dronezone"},
+		LibTab:      ui.TabFolders,
+		BrowserDir:  "~/Music",
 		BrowserEntries: []ui.BrowserEntry{
 			{Kind: ui.EntryPlayFolder, Name: "Play this folder", Path: "~/Music", TrackCount: 14},
 			{Kind: ui.EntryDir, Name: "Ambient Nights", Path: "~/Music/Ambient Nights", TrackCount: 8},

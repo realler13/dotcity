@@ -104,15 +104,15 @@ type State struct {
 	SearchQuery     string
 
 	// In-app Library state (key 'o')
-	LibTab          LibraryTab
-	LibSelected     int
-	LibScroll       int
-	BrowserDir      string
-	BrowserEntries  []BrowserEntry
-	BrowserErr      string
-	HasMusicFolder  bool
-	LocalPlaylists  []PlaylistEntry
-	Recent          []RecentItem
+	LibTab         LibraryTab
+	LibSelected    int
+	LibScroll      int
+	BrowserDir     string
+	BrowserEntries []BrowserEntry
+	BrowserErr     string
+	HasMusicFolder bool
+	LocalPlaylists []PlaylistEntry
+	Recent         []RecentItem
 
 	// Stream URL paste modal (key 'u')
 	URLPrompt bool

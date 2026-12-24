@@ -15,14 +15,22 @@ No runtime or external tools are required. No Node.js, no mpv, no FFmpeg. Audio 
 Grab the latest archive for your platform (`linux/amd64`, `linux/arm64`, or `darwin/arm64`) from the [GitHub Releases](https://github.com/realler13/dotcity/releases) page, unpack it, and put `dotcity` on your `PATH`:
 
 ```bash
-tar -xzf dotcity-v0.3.0-linux-amd64.tar.gz
-cd dotcity-v0.3.0-linux-amd64
+tar -xzf dotcity-v0.3.1-linux-amd64.tar.gz
+cd dotcity-v0.3.1-linux-amd64
 ./dotcity
 ```
 
+**On a Mac:** the program is not signed with an Apple developer certificate, so macOS stops a copy that was downloaded with a browser. After unpacking, clear the download mark once:
+
+```bash
+xattr -d com.apple.quarantine ./dotcity
+```
+
+Or build it yourself with Go, as below.
+
 ### Build or install with Go
 
-Requires Go 1.24 or newer (no CGo needed on Linux or macOS):
+Requires Go 1.27.4 or newer (no CGo needed on Linux or macOS):
 
 ```bash
 git clone https://github.com/realler13/dotcity.git
@@ -128,7 +136,7 @@ The skyline, character architecture, and default palette are adapted from the sh
 
 ## Made with
 
-Built with **agy** (Gemini) and **Codex**, directed by **Denis Petrochenkov**.
+Built with **agy** (Gemini) and **Codex**, directed by **Denis**.
 
 ## Development and tests
 
