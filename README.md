@@ -132,7 +132,7 @@ Built-in internet radio channels are provided by [SomaFM](https://somafm.com/), 
 
 ## Companion to *Dotfiles*
 
-The skyline, character architecture, and default palette are adapted from the short film [*Dotfiles* by Slop Tape](https://sloptape.com).
+The skyline, character architecture, and default palette are adapted from the music video [*Dotfiles*](https://youtu.be/lS5REo_uIVk) by Slop Tape. More AI music videos: [sloptape.com](https://sloptape.com).
 
 ## Made with
 
